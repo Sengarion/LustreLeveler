@@ -151,6 +151,12 @@ Try it in your host ([what to try](docs/HOST_TESTS.md)), or record a hardware un
 *Ebur* comes from the Eburones, the ancient people of the region around Tongeren in Belgium, where the developer has his roots. *Klang* is German for
 sound: he now lives near Mount Rigi, in German-speaking Switzerland. **Belgian roots. Swiss precision.**
 
+## AI tools
+
+Eburklang Leveler is a human-supervised collaboration with AI tools. Most of the work was done with Claude (Anthropic), supported by GPT (OpenAI),
+which did reviews and assessments, and Gemini (Google), which gave occasional assessments and help with the signal processing.
+The decisions about sound, design and releases are the developer's.
+
 ## Licence
 
 [AGPLv3](LICENSE.md). [Credits](CREDITS.md) for the recordings and libraries, and the [licences of the libraries](THIRD_PARTY_NOTICES.md).
