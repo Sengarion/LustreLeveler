@@ -195,7 +195,7 @@ Compress and Limit; docs/DATASET_SOURCE.md). Written on 2027-01-02 from both pro
 Leveler's first three rows are for the full band. Opto's figures come from another tool with other rules for which frames count, so they can't be compared with Leveler's. Apart from scoring, Leveler looked at the test part when it prepared the
 recordings: ranges, levels and alignment, and the frames that are unusable at dial 0.
 
-Both projects write that they chose nothing by these scores. Opto's documents call its frozen result independent, meaning that its fit hadn't seen the recordings; Leveler had scored them the day before, so on this page it counts as retrospective.
+Both projects write that they chose nothing by these scores. Opto's frozen result is retrospective too: its fit hadn't seen the recordings, but Leveler had scored them the day before, and Opto itself in its first, matched score. Until 2027-01-02 Opto's documents called it independent; the figures are the same.
 
 **What the records leave open**
 
