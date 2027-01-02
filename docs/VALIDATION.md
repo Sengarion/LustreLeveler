@@ -176,6 +176,45 @@ Not tested for the first block: the other eleven rows at other factors and rates
 Nothing else changed. This was measured once, on 2027-01-01, and isn't part of the tests: 180 runs of the plugin before and after (five rates, every factor, Tolerance 0, 50 and 100 %, controls moved on the way), 22 million samples, are bit-identical where the settings came first, and so are 62 files rendered in REAPER,
 where the fault never showed. Units are drawn at random for each run, so the figures move a little. Repeat: `EburklangLevelerPluginTests "[first-block-report]"`.
 
+## Who has used the test recordings
+
+The one record for Eburklang Leveler and Eburklang Opto, which share these recordings: the test part of the LA-2A recordings by Simionato and Fasciani (`LA2A_analog_test.pickle`, 22 recordings of 61 s: dial 0 to 10,
+Compress and Limit; docs/DATASET_SOURCE.md). Written on 2027-01-02 from both projects' documents and commit dates; nothing was opened or scored for it.
+
+**All 22 have been scored, so none can give an independent result any more, for either plugin.** A frozen model can still be scored on them, but the result is retrospective.
+
+| Date | Plugin | What was scored | Recordings | Adjusted to them | Result, RMS dB |
+|---|---|---|---|---|---|
+| 2026-12-30 | Leveler | Models A, B and C, once. B is Opto's earlier Fix/2A recovery, refitted | All 22 | Nothing | 0.825, 0.581, 0.598 |
+| 2026-12-30 | Leveler | Model D, once. Added after the scores of A to C were known; the reason came from the training recordings | All 22 | Nothing | 0.419 |
+| 2026-12-31 | Leveler | Model E, an early version, as part of its final score (docs/DEEP_REDUCTION.md). Seventeen changes followed, none prompted by it | All 22 | Nothing | 0.368 |
+| 2026-12-31 | Opto | Fix/2A with its old and its new release, when the new one was finished | 16: dial 3 to 10 | Threshold, ratio and knee | 0.856 old, 0.679 new |
+| 2026-12-31 | Opto | The same two again, after an outside review, with the tool that is in use now; also in groups, with the places of the largest errors | The same 16 | Matched: threshold, ratio and knee. Frozen: nothing | Matched 0.861 and 0.677, frozen 1.102 and 0.885 |
+| 2026-12-31 | Leveler | The model of 0.1.0, tiers 1 and 2 of this page. Run again after a mistake in the scoring ("One correction") | All 22 | Tier 1: nothing. Tier 2: one gain per dial position | Tier 1: 0.259 above 15 Hz, 0.328 full band |
+
+Leveler's first three rows are for the full band. Opto's figures come from another tool with other rules for which frames count, so they can't be compared with Leveler's. Apart from scoring, Leveler looked at the test part when it prepared the
+recordings: ranges, levels and alignment, and the frames that are unusable at dial 0.
+
+Both projects write that they chose nothing by these scores. Opto's documents call its frozen result independent, meaning that its fit hadn't seen the recordings; Leveler had scored them the day before, so on this page it counts as retrospective.
+
+**What the records leave open**
+
+- The time of day. Only the dates are written down; the order within 2026-12-31 is taken from the commits, which came after the runs.
+- How often a tool was started. "Once" is what the documents say about A to D and about Opto's new release; repeated runs of the same model aren't counted anywhere.
+- Whether anyone listened to the test recordings or looked at their waveforms.
+- When Opto's 95 % intervals were worked out, which draw on the same 16 recordings.
+
+Since then neither project's documents mention another use. The converted recordings were removed on 2026-12-31; later that day Opto noted that it couldn't repeat its score for that reason.
+
+### Reservations
+
+Before opening any of the test recordings, in either project: add a row here, and only then open them. One project at a time: while a row has no outcome, the other one waits. Afterwards fill in the outcome and add a row to the table above.
+
+| Date | Plugin | Purpose | Which recordings | Outcome |
+|---|---|---|---|---|
+
+None so far.
+
 ## What an independent test needs
 
 The recording plan, with test signals and rules: docs/CAPTURE_PROTOCOL.md. In short: a unit nobody has fitted, its level calibration written down (dBu for digital full scale), recorded once and kept closed until the model and the rules are fixed:
